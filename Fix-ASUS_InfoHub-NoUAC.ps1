@@ -673,6 +673,7 @@ function Show-Menu {
     Write-Host '    [5]  刷新状态'
     Write-Host '    [0]  退出'
     Write-Bar '-'
+    Write-Host '  项目：https://github.com/wenbenk/asus-infohub-no-uac' -ForegroundColor DarkGray
 }
 
 function Show-Screen {
@@ -702,7 +703,10 @@ function Start-Interactive {
             '4' { Invoke-TestLaunch }
             '5' { continue }
             '0' { return }
-            default { Write-Note "无效的编号：$choice" 'Red' }
+            default {
+                Write-Note "无效的编号：$choice" 'Red'
+                Start-Sleep -Milliseconds 900
+            }
         }
 
         if ($choice -in @('1', '2', '3', '4')) {
