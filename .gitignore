@@ -1,0 +1,14 @@
+# 操作日志与临时文件
+*.log
+*.tmp
+*.out
+*.err
+
+# 探测/调试残留
+probe_task.xml
+task.xml
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
